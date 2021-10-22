@@ -26,7 +26,7 @@ Mobile Computers:
 These are made for ease of transport. Examples include; laptops, tablets, things like that.
 They need sufficient RAM, possible SSD, compatible smartphones help, projectors for bigger displays, as well as portable speakers/headphones for audio output.
 
-## **SysInternals Tools**
+
 
 
 
