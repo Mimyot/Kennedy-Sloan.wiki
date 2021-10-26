@@ -13,3 +13,4 @@ Running the command "pslist>%userprofile%\desktop\processes.txt" within the comm
 
 DU download- https://docs.microsoft.com/en-us/sysinternals/downloads/du
 
+Putting the following line into the command prompt in the folder with DU, du-c"c:\Program Files\*" , will 
